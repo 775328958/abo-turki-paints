@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>دهانات أبو تركي - الرئيسية</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; 
+            padding: 0;
+            background-color: #f9f9f9;
+            direction: rtl;
+            color: #333;
+        }
+        header {
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo svg {
+            width: 40px;
+            height: 40px;
+            fill: white;
+        }
+        .logo h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        .work-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .work-item {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+            overflow: hidden;
+            text-align: center;
+        }
+        .work-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .work-item p {
+            margin: 10px;
+            font-weight: bold;
+            color: #0d47a1;
+        }
+        footer {
+            text-align: center;
+            padding: 20px 10px;
+            background-color: #0d47a1;
+            color: white;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <!-- رمز فرشاة دهان بسيط (SVG) -->
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="فرشاة دهان">
+                <path d="M45 2L19 28l-4 21 21-4 26-26-17-17zM21 30L29 38 35 32 27 24 21 30z"/>
+            </svg>
+            <h1>دهانات أبو تركي</h1>
+        </div>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="about.html">عن الشركة</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>أعمالنا</h2>
+            <div class="work-gallery">
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x180?text=دهان+غرفة+معيشة" alt="دهان غرفة معيشة" />
+                    <p>دهان غرفة معيشة بألوان هادئة</p>
+                </div>
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x180?text=دهان+حمام" alt="دهان حمام" />
+                    <p>دهان حمام بألوان جذابة</p>
+                </div>
+                <div class="work-item">
+                    <img src="https://via.placeholder.com/300x180?text=دهان+مطبخ" alt="دهان مطبخ" />
+                    <p>دهان مطبخ حديث</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 دهانات أبو تركي - جميع الحقوق محفوظة
+    </footer>
+</body>
+</html>
+
+
+---
